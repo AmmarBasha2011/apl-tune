@@ -1,0 +1,20 @@
+{
+  "name": "tune",
+  "package": "tune",
+  "version": "1.0.0",
+  "title": "مكتبة tune — مكتبة tests للغة APL للغة APL",
+  "description": "مكتبة tests للغة APL. كلمات عربية للغة APL تلف حزمة tests.",
+  "entry": "tune_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "tune"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "tune"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-tune"
+}
